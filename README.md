@@ -1,4 +1,4 @@
-## RADIO-HEAD-Privacy-Policy
+## RADIO-CREEP-Privacy-Policy
 
 # 1. Data Collection and Usage
 The Application is designed with a strong focus on user privacy and local data processing.
